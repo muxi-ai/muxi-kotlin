@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "org.muxi"
-version = "1.20260713.0"
+version = "1.20261227.0"
 
 repositories {
     mavenCentral()
